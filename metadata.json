@@ -1,0 +1,5 @@
+{
+  "name": "CrewAI Manager Pro (React)",
+  "description": "A powerful, browser-based agent orchestration platform. Design AI crews, define specialized agents, assign tasks, and execute complex research workflows directly in your browser using the Gemini API.",
+  "requestFramePermissions": []
+}
